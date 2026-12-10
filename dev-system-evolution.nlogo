@@ -156,6 +156,7 @@ GRAPHICS-WINDOW
 1
 ticks
 30.0
+
 BUTTON
 10
 10
@@ -172,6 +173,7 @@ X
 NIL
 NIL
 1
+
 BUTTON
 120
 10
@@ -188,6 +190,7 @@ NIL
 NIL
 NIL
 1
+
 SLIDER
 10
 53
@@ -202,6 +205,7 @@ release-rate
 1
 NIL
 HORIZONTAL
+
 SLIDER
 10
 96
@@ -216,6 +220,7 @@ gate-strictness
 1
 ticks
 HORIZONTAL
+
 SLIDER
 10
 139
@@ -230,6 +235,7 @@ value-per-integration
 1
 $
 HORIZONTAL
+
 MONITOR
 10
 190
@@ -240,6 +246,7 @@ maturity
 0
 1
 11
+
 MONITOR
 10
 243
@@ -250,6 +257,7 @@ shipped
 0
 1
 11
+
 MONITOR
 10
 296
@@ -260,6 +268,7 @@ count integrations
 0
 1
 11
+
 MONITOR
 10
 349
@@ -270,6 +279,7 @@ word "$" money
 0
 1
 11
+
 PLOT
 230
 472
