@@ -159,8 +159,8 @@ ticks
 BUTTON
 10
 10
-100
-33
+110
+43
 NIL
 setup
 NIL
@@ -175,8 +175,8 @@ NIL
 BUTTON
 120
 10
-80
-33
+200
+43
 go
 go
 T
@@ -191,8 +191,8 @@ NIL
 SLIDER
 10
 53
-200
-33
+210
+86
 release-rate
 release-rate
 0
@@ -205,8 +205,8 @@ HORIZONTAL
 SLIDER
 10
 96
-200
-33
+210
+129
 gate-strictness
 gate-strictness
 0
@@ -219,8 +219,8 @@ HORIZONTAL
 SLIDER
 10
 139
-200
-33
+210
+172
 value-per-integration
 value-per-integration
 0
@@ -233,8 +233,8 @@ HORIZONTAL
 MONITOR
 10
 190
-200
-45
+210
+235
 system stage
 maturity
 0
@@ -243,8 +243,8 @@ maturity
 MONITOR
 10
 243
-200
-45
+210
+288
 integrations shipped
 shipped
 0
@@ -253,8 +253,8 @@ shipped
 MONITOR
 10
 296
-200
-45
+210
+341
 in flight
 count integrations
 0
@@ -263,8 +263,8 @@ count integrations
 MONITOR
 10
 349
-200
-45
+210
+394
 money earned
 word "$" money
 0
@@ -273,8 +273,8 @@ word "$" money
 PLOT
 230
 472
-620
-160
+850
+632
 Throughput
 ticks
 shipped
